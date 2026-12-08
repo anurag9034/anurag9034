@@ -1,4 +1,5 @@
-![101705548-26d24600-3aad-11eb-96ba-a53161c82915(1)](https://user-images.githubusercontent.com/97899907/163699269-6bb48586-f635-4805-8d83-d248274ba838.jpg)
+<img width="1400" height="425" alt="image" src="https://github.com/user-attachments/assets/fbcce169-2a2e-4df7-8833-a7f660ccd6fb" />
+
 
 ### Hi there 👋
 
