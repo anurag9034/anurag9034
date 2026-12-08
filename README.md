@@ -3,7 +3,7 @@
 
 ### Hi there 👋
 
-**Senior Cybersecurity Analyst** based in Canada.
+**Senior Cybersecurity Analyst** 
 
 I work on incident response, threat detection and vulnerability management, and I build small tools that help teams decide what to fix first.
 
